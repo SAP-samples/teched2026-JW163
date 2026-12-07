@@ -88,7 +88,7 @@ the system decides *how* to present it in Joule Work.
 
 ## 2.1 Sign in
 
-Open **SAP Joule Studio**: <https://747391938.eu10.sapdas.cloud.sap/new/>
+Open **SAP Joule Studio**: <https://747238487.eu10.sapdas.cloud.sap/new/>
 
 On the **Log On** screen, sign in with the credentials assigned to your number, from [the credentials repository](https://github.com/Sebastianwerner1985/163/blob/main/JouleWork.md):
 
