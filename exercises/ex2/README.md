@@ -123,7 +123,7 @@ The **Create Agent** dialog opens. Fill it in using the marked areas:
   for clarification:
 
     ```
-    Please create an agent. The agent should be based on SAPs SFlight demo scenario which is available for RAP and CAP. The purpose is to create a demo agent to retrieve travels, e.g. by customer, by agency, etc. and see the details of a specific travel. Please skip clarifying questions and proceed to the agent creation.
+    Please create an agent. The agent should be based on SAPs SFlight demo scenario which is available for RAP and CAP. The purpose is to create a demo agent to retrieve travels, e.g. by customer, by agency, etc. and see the details of a specific travel. As this is a tech demo ignore available APIs and build a CAP project for the SFlight scenario. For now it is only intended to use the preview with mock data to show how it works. Expected solution artifacts are the agent, a cap service and a mcp server. Please skip clarifying questions and proceed to the agent creation.
     ```
 
 3. **Quick Create** (3). Leave **Quick Create** ticked — *"Skip clarifying
